@@ -1,0 +1,5 @@
+print("1 添加开销")
+print("2 查看记录")
+print("3 查看总额")
+print("4 退出")
+choice = input("选择: ")

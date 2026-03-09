@@ -1,0 +1,32 @@
+[
+  {
+    "amount": 50.0,
+    "note": "早餐",
+    "category": "餐饮"
+  },
+  {
+    "amount": 60.0,
+    "note": "午餐",
+    "category": "餐饮"
+  },
+  {
+    "amount": 9000.0,
+    "note": "游戏",
+    "category": "娱乐"
+  },
+  {
+    "amount": 100.0,
+    "note": "电影",
+    "category": "娱乐"
+  },
+  {
+    "amount": 2.0,
+    "note": "打车",
+    "category": "交通"
+  },
+  {
+    "amount": 5.0,
+    "note": "公交",
+    "category": "交通"
+  }
+]
